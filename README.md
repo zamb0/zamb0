@@ -7,8 +7,7 @@
   - 🚀 https://zambo.me
   - 📨 zamboni.fabio01@universitadipavia.it
 
-
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=zamb0&show_icons=true&include_all_commits=true&hide_border=true" alt="zamb0's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zamb0&layout=donut&hide=css" /></a> |
+| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-stats-extended.vercel.app/api?username=zamb0&show_icons=true&include_all_commits=true&hide_border=true" alt="zamb0's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zamb0&layout=donut&hide=css" /></a> |
 |-------------|-------------|
 | <a href="https://github.com/ignacio-cuadra/github-readme-codewars"><img align="center" src="https://codewars-stats-ignacio-cuadra.vercel.app/?username=zamb0" /></a> | <a href="https://cataas.com"><img align="center" width="300" height="200" src="https://cataas.com/cat?height=300" /></a> |
 
