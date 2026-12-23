@@ -5,7 +5,7 @@
 - 🦾 Working in Università di Pavia as Tutor and Laboratory Assistant for Automation and Controls Systems
 - 📫 How to reach me:
   - 🚀 https://zambo.me
-  - 📨 zamboni.fabio01@universitadipavia.it
+  - 📨 storti.sbadigli_7d@icloud.com
 
 | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-stats-extended.vercel.app/api?username=zamb0&show_icons=true&include_all_commits=true&hide_border=true" alt="zamb0's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zamb0&layout=donut&hide=css" /></a> |
 |-------------|-------------|
